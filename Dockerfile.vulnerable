@@ -1,0 +1,6 @@
+# DO NOT DEPLOY. Used only to prove the pipeline's vulnerability gate blocks old images.
+# Python 3.6 on Debian Buster is end-of-life and carries many CRITICAL CVEs.
+FROM python:3.6-slim-buster
+WORKDIR /app
+COPY app/ .
+CMD ["python", "-c", "print('this image must never be pushed')"]

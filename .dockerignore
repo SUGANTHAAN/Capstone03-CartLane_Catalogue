@@ -1,0 +1,35 @@
+# Git files
+.git
+.gitignore
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment and secret files
+.env
+.env.*
+*.pem
+*.key
+local-secrets/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Vulnerable demonstration Dockerfile
+Dockerfile.vulnerable
